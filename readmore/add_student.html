@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Student Registration</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    .login-container {
+      max-width: 500px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #212529;
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 25px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #007bff;
+    }
+
+    .form-row {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #555;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      transition: border-color 0.3s;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="password"]:focus,
+    select:focus {
+      border-color: #007bff;
+      outline: none;
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      background-color: #007bff;
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+
+    form + form {
+      margin-top: 10px;
+    }
+
+    form[action="admin_index.php"] button {
+      background-color: #6c757d;
+    }
+
+    form[action="admin_index.php"] button:hover {
+      background-color: #5a6268;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="login-container">
+    <h2>👨‍🎓 Student Registration</h2>
+
+    <form action="student_add.php" method="POST" autocomplete="off">
+      <div class="form-row">
+        <label for="name">Full Name:</label>
+        <input type="text" name="name" id="name" placeholder="student name" required />
+      </div>
+
+      <div class="form-row">
+        <label for="standard">Standard:</label>
+        <input type="text" name="standard" id="standard" placeholder="student standard" required />
+      </div>
+
+      <div class="form-row">
+        <label for="gender">Gender:</label>
+        <select name="gender" id="gender" required>
+          <option value="">--Select--</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="mobile">Mobile No:</label>
+        <input type="text" name="mobile" id="mobile" placeholder="student mobile" required />
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="student email" required />
+      </div>
+
+      <div class="form-row">
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="create password" required />
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <form action="admin_index.php">
+      <button type="submit">Back to Home</button>
+    </form>
+  </div>
+</body>
+
+</html>
